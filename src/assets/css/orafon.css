@@ -1941,7 +1941,7 @@ header.site.is-scrolled{box-shadow:0 1px 0 var(--border),0 10px 30px -18px rgba(
    and then .in when the banner is on screen (transitions live only there). Without JS or with reduced motion: static. */
 .wide-banner .wb-bg{position:absolute;inset:0;width:100%;height:100%;display:block;overflow:hidden}
 .wb-bg > svg{position:absolute;inset:0;width:100%;height:100%;display:block}
-.wb-orb{will-change:transform,opacity;backface-visibility:hidden}
+.wb-orb{will-change:transform,opacity;backface-visibility:hidden;overflow:visible}
 .wb-anim .wb-orb-l{transform:translate3d(-22%,37.5%,0);opacity:0}
 .wb-anim .wb-orb-r{transform:translate3d(32%,0,0);opacity:0}
 .wb-anim .wb-logo{opacity:0;scale:.96}
