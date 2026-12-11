@@ -12,10 +12,14 @@ eleventyComputed:
 {%- set D = db[lang] -%}
 {%- set A = D.about -%}
 <div class="container"><nav class="breadcrumb" aria-label="breadcrumb"><a href="{{ '/' | u(lang) }}">{{ T.home }}</a><span>›</span>{{ T.about }}</nav></div>
-<section class="ab-hero"><div class="container">
-  <h1 class="display">{{ A.title }} <span class="grad-text">{{ A.highlight }}</span></h1>
-  <p class="lead" style="font-size:18px;color:var(--text-muted);max-width:65ch;margin-top:18px;line-height:1.8">{{ A.lead }}</p>
-  <p style="margin-top:12px;font-weight:600">{{ D.site.company_name }}{% if D.site.founded %} <span class="muted" style="font-weight:500">· {{ T.founded }} {{ D.site.founded | dateFmt(lang) }}</span>{% endif %}</p>
+<section class="tech-hero ab-head"><div class="container">
+  <div class="tech-band tb-about">
+    <div class="tb-inner">
+      <h1 class="display">{{ A.title }} <span class="grad-text">{{ A.highlight }}</span></h1>
+      <p>{{ A.lead }}</p>
+      <p class="ab-co">{{ D.site.company_name }}{% if D.site.founded %} <span>· {{ T.founded }} {{ D.site.founded | dateFmt(lang) }}</span>{% endif %}</p>
+    </div>
+  </div>
 </div></section>
 {% include "partials/stats.njk" %}
 {%- if A.cards and A.cards.length %}
