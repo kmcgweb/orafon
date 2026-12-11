@@ -53,7 +53,12 @@
   var io = new IntersectionObserver(function (entries) {
     entries.forEach(function (e) { if (e.isIntersecting) reveal(e.target); });
   }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
-  items.forEach(function (el) { io.observe(el); });
+  // product cards start easing in well before they scroll into view, so a long grid never shows
+  // a blank gap that reads as "no more products"
+  var cardIo = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { if (e.isIntersecting) { cardIo.unobserve(e.target); reveal(e.target); } });
+  }, { rootMargin: "0px 0px 35% 0px", threshold: 0 });
+  items.forEach(function (el) { (el.classList.contains("prod-card") ? cardIo : io).observe(el); });
 
   // filtered lists (products, dealers) un-hide cards later: show those straight away
   new MutationObserver(function (list) {

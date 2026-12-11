@@ -1633,7 +1633,8 @@ body.has-sticky .fab{bottom:90px}
 /* the hidden state has no transition, so tagging an element never fades visible content out first */
 .mo .mo-rv{opacity:0;transform:translateY(18px)}
 .mo .mo-rv.mo-in{opacity:1;transform:none;transition:opacity .7s cubic-bezier(.22,.61,.36,1),transform .7s cubic-bezier(.22,.61,.36,1);transition-delay:calc(var(--i,0) * 70ms)}
-.mo .prod-card.mo-rv.mo-in{transition:opacity .7s cubic-bezier(.22,.61,.36,1),transform .45s cubic-bezier(.22,.61,.36,1),box-shadow .3s;transition-delay:calc(var(--i,0) * 70ms),0s,0s}
+.mo .prod-card.mo-rv{transform:translateY(10px)}
+.mo .prod-card.mo-rv.mo-in{transform:none;transition:opacity .35s ease-out,transform .35s ease-out,box-shadow .3s;transition-delay:calc(var(--i,0) * 30ms),calc(var(--i,0) * 30ms),0s}
 .mo-progress{position:fixed;left:0;right:0;top:0;height:2px;z-index:60;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--primary),#2A9FD8);pointer-events:none}
 header.site{transition:box-shadow .3s ease}
 header.site.is-scrolled{box-shadow:0 1px 0 var(--border),0 10px 30px -18px rgba(12,20,70,.35)}
