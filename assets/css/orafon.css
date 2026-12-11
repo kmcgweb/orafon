@@ -2060,3 +2060,15 @@ a.ct-item:hover .v{color:var(--primary);text-decoration:underline;text-underline
 .mgf-kicker{display:none}
 /* products mega menu: the featured card keeps its full border (an old rule removed the left edge) */
 .mg3 .mg-feature{border-left:1px solid var(--border)}
+
+/* about: header band in the same style as the articles page (background photo can go on .tb-about later) */
+.ab-head{margin-bottom:8px}
+.tech-band.tb-about .tb-inner{max-width:820px}
+.tech-band.tb-about p{max-width:65ch}
+.tech-band .ab-co{margin-top:14px;font-size:15px;font-weight:600;color:var(--text)}
+.tech-band .ab-co span{font-weight:500;color:var(--text-muted)}
+.tech-band.tb-about{background:linear-gradient(90deg,rgba(255,255,255,.55),rgba(255,255,255,.15) 45%,rgba(255,255,255,0) 65%),url(/assets/uploads/about-cover.webp?v=2) 85% 90%/cover no-repeat #CFE4F8;border:none;min-height:360px}
+.tech-band.tb-about::before{display:none}
+.tech-band.tb-about{display:flex;align-items:center}
+.tech-band.tb-about .tb-inner{max-width:min(820px,62%)}
+@media (max-width:760px){.tech-band.tb-about{background:linear-gradient(180deg,#EEF6FE calc(100% - 280px),rgba(238,246,254,0) calc(100% - 150px)),url(/assets/uploads/about-cover.webp?v=2) 90% 100%/auto 280px no-repeat,#EEF6FE;padding-bottom:200px}.tech-band.tb-about .tb-inner{max-width:100%}}
