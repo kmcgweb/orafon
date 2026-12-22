@@ -51,9 +51,12 @@ function isEmpty(v) {
   return v === undefined || v === null || v === "" || (Array.isArray(v) && v.length === 0);
 }
 
+// Google title / description never fall back to the Thai text on English pages (those pages use their own defaults)
+const NO_FALLBACK = ["seo_title", "seo_description"];
 function localize(raw, lang) {
   const out = { ...(raw[DEFAULT_LANG] || {}) };
   if (lang !== DEFAULT_LANG) {
+    for (const k of NO_FALLBACK) delete out[k];
     for (const [k, v] of Object.entries(raw[lang] || {})) if (!isEmpty(v)) out[k] = v;
   }
   return out;
@@ -166,7 +169,8 @@ function buildDb() {
           ? [`${seoKeyword} ${p.name}`, p.tagline].filter(Boolean).join(" – ")
           : [p.name, p.tagline].filter(Boolean).join(" – ");
         const titleName = kwTitle ? `${p.name} ${kwTitle}` : p.name;
-        const seoTitle = p.tagline ? `${titleName} | ${p.tagline}` : titleName;
+        // a Google title typed in the CMS (seo_title) wins over the automatic one
+        const seoTitle = p.seo_title ? String(p.seo_title).trim() : p.tagline ? `${titleName} | ${p.tagline}` : titleName;
         const baseDesc = p.seo_description || p.short || "";
         const seoDescription = kwTitle && lang === "th" && !baseDesc.includes(kwTitle) ? `${kwTitle} · ${baseDesc}` : baseDesc;
         return { ...p, imageAlt, seoTitle, seoKeyword, seoDescription, seoH1: lang === "th" ? kwTitle : "", packages, ref, brandObj, searchText, labels, eco, tags, packText, packShort, oilData, coverImage, gallery, tankColor, apps, appKeys, category, menuName, oilType, kind, oilGrade, previewChips };

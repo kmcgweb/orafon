@@ -6,8 +6,8 @@ section: technical
 eleventyComputed:
   lang: "{{ entry.lang }}"
   pathKey: "/articles/{{ entry.item.slug }}/"
-  title: "{{ entry.item.title }}"
-  description: "{{ entry.item.excerpt }}"
+  title: "{{ (entry.item.seo_title or entry.item.title) | safe }}"
+  description: "{{ (entry.item.seo_description or entry.item.excerpt) | safe }}"
   ogImage: "{{ entry.item.cover or '' }}"
 ---
 {%- from "partials/macros.njk" import icon -%}

@@ -137,6 +137,7 @@ collections:
         fields:
           - { name: q, label: "คำถาม", widget: string }
           - { name: a, label: "คำตอบ", widget: text }
+      - { name: seo_title, label: "ชื่อบน Google", hint: "ชื่อที่แสดงในผลค้นหา ระบบต่อท้าย — ORAFON ให้เอง · ไม่ควรเกิน 55 ตัวอักษร · เว้นว่าง = ระบบตั้งให้เอง", widget: string, required: false, i18n: true }
       - { name: seo_description, label: "คำอธิบายสำหรับ Google", widget: text, required: false, i18n: true }
       - { name: seo_keyword, label: "คำค้นหลัก (SEO)", hint: "เว้นว่าง = ระบบตั้งให้เอง (น้ำยาแอร์ R32 / น้ำมันคอมแอร์ POE68) · ใส่เองเมื่อสินค้าไม่ใช่น้ำยาหรือน้ำมัน เช่น น้ำยาล้างระบบแอร์ R141b", widget: string, required: false, i18n: true }
       - { name: eco, label: "ป้ายรักษ์โลก (ใบไม้)", hint: "อัตโนมัติ = แสดงเมื่อค่า GWP ต่ำกว่า 150 และไม่ทำลายโอโซน", widget: select, default: "", options: [{ label: "อัตโนมัติ", value: "" }, { label: "แสดงเสมอ", value: "yes" }, { label: "ไม่แสดง", value: "no" }], required: false }
@@ -236,6 +237,8 @@ collections:
       - { name: date, label: "วันที่", widget: datetime, time_format: false, format: "YYYY-MM-DD" }
       - { name: cover, label: "รูปหน้าปก", widget: image, required: false }
       - { name: excerpt, label: "เกริ่นนำ", widget: text, required: false, i18n: true }
+      - { name: seo_title, label: "ชื่อบน Google", hint: "ชื่อที่แสดงในผลค้นหา ระบบต่อท้าย — ORAFON ให้เอง · ไม่ควรเกิน 55 ตัวอักษร · เว้นว่าง = ระบบตั้งให้เอง", widget: string, required: false, i18n: true }
+      - { name: seo_description, label: "คำอธิบายสำหรับ Google", widget: text, required: false, i18n: true }
       - { name: body, label: "เนื้อหา", widget: markdown, i18n: true }
       - { name: draft, label: "ซ่อน (ฉบับร่าง)", widget: boolean, default: false }
 
