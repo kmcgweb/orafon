@@ -37,9 +37,9 @@ th:
     - title: เอกสาร TDS/SDS
       text: ขอรับได้ที่หัวข้อ "เอกสาร" หรือทีม ORAFON
   description: |-
-    ORAFON R-1234yf เป็นสารทำความเย็นประเภท HFO แบบสารเดี่ยว หมายเลข ASHRAE R-1234yf ส่วนผสม CH₂=CFCF₃ (2,3,3,3-Tetrafluoropropene) จัดอยู่ในกลุ่มความปลอดภัย A2L ตามมาตรฐาน ASHRAE 34 มีค่า GWP (AR4) 4 และ ODP 0
+    ORAFON R-1234yf เป็นน้ำยาแอร์รถยนต์ (สารทำความเย็น) ประเภท HFO แบบสารเดี่ยว หมายเลข ASHRAE R-1234yf ส่วนผสม CH₂=CFCF₃ (2,3,3,3-Tetrafluoropropene) จัดอยู่ในกลุ่มความปลอดภัย A2L ตามมาตรฐาน ASHRAE 34 มีค่า GWP (AR4) 4 และ ODP 0
 
-    เป็นสารมาตรฐานในแอร์รถยนต์รุ่นใหม่ที่ใช้แทน R-134a ค่า GWP ต่ำมาก ช่วยให้ผู้ผลิตรถยนต์และอู่ซ่อมรองรับกฎระเบียบด้านสิ่งแวดล้อม ใช้ได้กับระบบที่ออกแบบมาสำหรับ R-1234yf เท่านั้น
+    เป็นสารมาตรฐานในแอร์รถยนต์รุ่นใหม่ที่ใช้แทน R-134a ค่า GWP ต่ำมาก ช่วยให้ผู้ผลิตรถยนต์และอู่ซ่อมรองรับกฎระเบียบด้านสิ่งแวดล้อม ใช้ได้กับระบบที่ออกแบบมาสำหรับ R-1234yf เท่านั้น อ่านเพิ่ม: [R-1234yf กับ R-134a ต่างกันอย่างไร](/articles/r1234yf-vs-r134a/)
 
     **ข้อควรระวัง:** R-1234yf จัดอยู่ในกลุ่ม A2L (ติดไฟได้เล็กน้อย) ต้องใช้กับอุปกรณ์และเครื่องมือที่รองรับ และช่างที่ผ่านการอบรมการจัดการสารกลุ่มนี้
 
@@ -50,12 +50,20 @@ th:
       label: Technical Data Sheet (TDS)
       file: ''
   faq:
+    - q: ดูอย่างไรว่ารถใช้น้ำยาแอร์ R-1234yf?
+      a: ดูเบอร์สารและปริมาณบรรจุจากป้ายในห้องเครื่องหรือคู่มือรถ อย่าเดาจากรุ่นหรือปีของรถ
     - q: ใช้ R-1234yf เติมแทนในแอร์รถที่ใช้ R-134a ได้ไหม?
       a: ไม่แนะนำ R-1234yf ใช้กับระบบที่ออกแบบมาสำหรับสารนี้โดยเฉพาะ (หัวเติมและอุปกรณ์ต่างกัน) ควรตรวจสอบป้ายระบุสารในห้องเครื่องหรือปรึกษาทีม ORAFON
     - q: ติดไฟหรือไม่ ปลอดภัยแค่ไหน?
       a: จัดอยู่ในกลุ่ม A2L ตามมาตรฐาน ASHRAE 34 ติดไฟได้เล็กน้อย ต้องใช้อุปกรณ์ที่รองรับและช่างที่ผ่านการอบรม
+    - q: R-1234yf ใช้กับน้ำมันคอมเพรสเซอร์อะไร?
+      a: ใช้ชนิดที่ผู้ผลิตรถหรือคอมเพรสเซอร์กำหนด น้ำมันของระบบ R-134a อาจใช้กับ R-1234yf ไม่ได้ แม้เป็นเบอร์ความหนืดเดียวกัน และคอมเพรสเซอร์ไฟฟ้าในรถไฮบริดและรถไฟฟ้าหลายรุ่นใช้น้ำมัน POE
+    - q: ต้องใช้เครื่องมืออะไรในการเติม?
+      a: ใช้เครื่องเติมและเครื่องกู้คืนสารที่รองรับ R-1234yf และสารกลุ่ม A2L พร้อมหัวต่อเฉพาะของ R-1234yf ไม่ควรใช้หัวแปลงเพื่อเติมข้ามเบอร์
     - q: มีขนาดบรรจุอะไรบ้าง ขอราคาอย่างไร?
-      a: มีถัง DAC ขนาด 5 kg ติดต่อทีม ORAFON เพื่อสอบถามสต็อกและขอใบเสนอราคา ผ่านปุ่ม "ขอใบเสนอราคา" LINE หรือโทรศัพท์
+      a: มีถัง DAC ขนาด 5 kg แจ้งจำนวนที่ต้องการกับทีม ORAFON เพื่อสอบถามสต็อกและขอใบเสนอราคา ผ่านปุ่ม "ขอใบเสนอราคา" LINE หรือโทรศัพท์
+  h1_extra: น้ำยาแอร์ R1234yf
+  seo_title: น้ำยาแอร์ R1234yf (R-1234yf) ถัง 5 kg
   seo_description: ORAFON R-1234yf สารทำความเย็น HFO สำหรับแอร์รถยนต์รุ่นใหม่ A2L GWP 4 ถัง DAC 5 kg จัดจำหน่ายโดย ORAFON ขอใบเสนอราคาได้
   seo_keyword: ''
   eco: ''
@@ -89,18 +97,24 @@ en:
   description: |-
     ORAFON R-1234yf is an HFO refrigerant (single component), ASHRAE number R-1234yf, composition CH₂=CFCF₃ (2,3,3,3-Tetrafluoropropene). It is classified A2L under ASHRAE 34, with GWP (AR4) 4 and ODP 0.
 
-    It is the standard refrigerant in new automotive AC in place of R-134a. Its ultra-low GWP helps carmakers and workshops meet environmental regulations. Use it only in systems designed for R-1234yf.
+    It is the standard refrigerant in new automotive AC in place of R-134a. Its ultra-low GWP helps carmakers and workshops meet environmental regulations. Use it only in systems designed for R-1234yf. Read more: [R-1234yf vs R-134a](/en/articles/r1234yf-vs-r134a/)
 
     **Caution:** R-1234yf is classified A2L (mildly flammable). Use compatible equipment and tools, and technicians trained to handle this class of refrigerant.
 
     An ORAFON-brand product from Oranoss Co., Ltd., backed by TDS/SDS documents and technical advice on choosing the right refrigerant. Contact us for stock and a quotation.
   applications: []
   faq:
+    - q: How do I know if a car uses R-1234yf?
+      a: Check the refrigerant and charge amount on the under-bonnet label or in the vehicle manual. Do not guess from the model or year.
     - q: Can R-1234yf be used to top up a car AC that runs on R-134a?
       a: Not recommended. R-1234yf is for systems designed for it (fittings and components differ). Check the refrigerant label under the bonnet or ask the ORAFON team.
     - q: Is it flammable? How safe is it?
       a: It is classified A2L under ASHRAE 34 (mildly flammable). Use compatible equipment and trained technicians.
+    - q: Which compressor oil does R-1234yf use?
+      a: Use the oil specified by the vehicle or compressor maker. Oil for R-134a systems may not suit R-1234yf, even at the same viscosity grade, and electric compressors in many hybrid and electric vehicles use POE oil.
+    - q: What tools are needed for charging?
+      a: Charging and recovery equipment suitable for R-1234yf and A2L refrigerants, with the unique R-1234yf fittings. Do not use adapters to charge a different refrigerant.
     - q: Which pack sizes are available, and how do I get a price?
-      a: A 5 kg DAC cylinder. Contact the ORAFON team for stock and a quotation via the "Request a quote" button, LINE or phone.
+      a: A 5 kg DAC cylinder. Tell the ORAFON team the quantity you need for stock and a quotation via the "Request a quote" button, LINE or phone.
   seo_description: ORAFON R-1234yf HFO refrigerant for new automotive AC, A2L, GWP 4, 5 kg DAC cylinder. Distributed by ORAFON — request a quotation.
   seo_keyword: ''

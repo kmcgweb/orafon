@@ -83,6 +83,8 @@ th:
 
     สาร HFC ชนิดเดี่ยว ไม่ติดไฟ (A1) ใช้ในแอร์รถยนต์รุ่นเดิม ตู้เย็น ตู้แช่อุณหภูมิปานกลาง และชิลเลอร์
 
+    รถยนต์รุ่นใหม่บางรุ่นใช้ [ORAFON R-1234yf](/products/orafon-r1234yf/) แทน และไม่ควรเติมแทนกัน อ่านเพิ่ม: [R-1234yf กับ R-134a ต่างกันอย่างไร](/articles/r1234yf-vs-r134a/)
+
     สินค้าแบรนด์ ORAFON ของ บริษัท โอราโนส จำกัด พร้อมเอกสาร TDS/SDS และคำปรึกษาจากทีมงานในการเลือกสารให้เหมาะกับระบบ ติดต่อเพื่อสอบถามขนาดบรรจุ สต็อก และขอใบเสนอราคา
   applications: []
   documents:
@@ -130,6 +132,8 @@ en:
     ORAFON R-134a is an HFC refrigerant (single component), ASHRAE number R-134a, composition CH₂FCF₃ (1,1,1,2-Tetrafluoroethane). It is classified A1 under ASHRAE 34, with GWP (AR4) 1430 and ODP 0.
 
     A single-component, non-flammable (A1) HFC used in legacy automotive AC, domestic refrigerators, medium-temperature refrigeration and chillers.
+
+    Some newer cars use [ORAFON R-1234yf](/en/products/orafon-r1234yf/) instead, and the two should not be interchanged. Read more: [R-1234yf vs R-134a](/en/articles/r1234yf-vs-r134a/)
 
     An ORAFON-brand product from Oranoss Co., Ltd., backed by TDS/SDS documents and technical advice on choosing the right refrigerant. Contact us for pack sizes, stock and a quotation.
   applications: []

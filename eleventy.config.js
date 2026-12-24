@@ -52,7 +52,7 @@ function isEmpty(v) {
 }
 
 // Google title / description never fall back to the Thai text on English pages (those pages use their own defaults)
-const NO_FALLBACK = ["seo_title", "seo_description"];
+const NO_FALLBACK = ["seo_title", "seo_description", "h1_extra"];
 function localize(raw, lang) {
   const out = { ...(raw[DEFAULT_LANG] || {}) };
   if (lang !== DEFAULT_LANG) {

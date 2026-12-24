@@ -90,7 +90,7 @@ eleventyComputed:
       </div>
 
       <div class="pd-info">
-        <h1 class="pd-title">{% if r and r.number and r.number in p.name %}{{ (p.name | escape | string) | replace(r.number, "<span class=\"pc-ref\">" ~ r.number ~ "</span>") | safe }}{% else %}{{ p.name }}{% endif %}</h1>
+        <h1 class="pd-title">{% if r and r.number and r.number in p.name %}{{ (p.name | escape | string) | replace(r.number, "<span class=\"pc-ref\">" ~ r.number ~ "</span>") | safe }}{% else %}{{ p.name }}{% endif %}{% if p.h1_extra %} <span class="pd-h1x">{{ p.h1_extra }}</span>{% endif %}</h1>
         <div class="pd-chips">
           {%- if r %}<span class="pd-chip is-fill">{{ r.class }}</span><span class="pd-chip">{{ r.number }}</span>{% if r.safety %}<span class="pd-chip sf sf-{{ r.safety }}">{{ r.safety }}</span>{% endif %}{% else %}<span class="pd-chip is-fill">{{ T.cats[p.category] }}</span>{% if p.oilType %}<span class="pd-chip">{{ p.oilType }}</span>{% endif %}{% endif %}
           {%- for l in p.tags %}{{ tagBadge(l, T) }}{% endfor %}
