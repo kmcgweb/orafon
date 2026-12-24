@@ -235,6 +235,7 @@ html{scroll-padding-top:130px}
 .pd-hero .gallery .main-img img{padding:56px 28px 20px}
 .pd-info{display:flex;flex-direction:column;gap:14px;padding-top:4px}
 .pd-title{font-size:clamp(28px,3vw,38px);font-weight:700;letter-spacing:-.02em;line-height:1.15;color:var(--text)}
+.pd-h1x{display:block;margin-top:6px;font-size:.58em;font-weight:600;letter-spacing:0;line-height:1.35}
 .pd-chips{display:flex;flex-wrap:wrap;gap:6px}
 .pd-chip{display:inline-flex;align-items:center;height:26px;padding:0 10px;border-radius:999px;font-size:12.5px;font-weight:600;border:1px solid #C8C9EA;color:var(--primary);background:#fff}
 .pd-chip.is-fill{background:var(--primary);border-color:var(--primary);color:#fff}
