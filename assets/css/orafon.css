@@ -608,6 +608,7 @@ a.ro-num:hover{color:var(--primary)}
 .ac-top b{font-size:15.5px}
 .ac-meta{font-size:12px;color:var(--text-muted)}
 .ac-save{font-size:12px;font-weight:700;color:#059669}
+.ac-warn{font-size:12px;line-height:1.45;font-weight:600;color:#92400E;background:#FEF3C7;border-radius:6px;padding:5px 8px;margin-top:4px;max-width:240px}
 .ac-prod{font-size:12px;font-weight:700;color:var(--primary);margin-top:4px}
 .alt-card.no-prod{border-style:dashed;border-left-style:solid;opacity:.85}
 .ro-prod{font-size:12.5px;font-weight:700;margin-top:4px}

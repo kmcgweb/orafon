@@ -182,6 +182,7 @@ collections:
       - { name: odp, label: "ODP", widget: string, default: "0" }
       - { name: boiling_point, label: "จุดเดือด / Bubble point (°C)", widget: string, required: false }
       - { name: replaces, label: "ใช้ทดแทนสาร", hint: "เช่น R-22, R-404A (ใช้สร้างตารางสารทดแทนอัตโนมัติ)", widget: list, required: false }
+      - { name: retrofit_note, label: "ข้อความเตือนในตารางสารทดแทน", hint: "เช่น เฉพาะระบบที่ออกแบบมาสำหรับสารนี้ (เว้นว่างได้)", widget: string, required: false, i18n: true }
       - { name: color, label: "สีหลักของรูปถัง", widget: color, default: "#4F46E5" }
       - { name: color2, label: "สีรองของรูปถัง", widget: color, default: "#7C3AED" }
       - { name: summary, label: "คำอธิบาย", widget: text, i18n: true }
