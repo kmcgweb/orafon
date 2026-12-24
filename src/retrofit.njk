@@ -46,6 +46,7 @@ eleventyComputed:
           <span class="ac-top"><b>{{ r.number }}</b>{% if r.safety %}<span class="chip sfc sf-{{ r.safety }}">{{ r.safety }}</span>{% endif %}</span>
           <span class="ac-meta">{{ r.class }} · GWP {{ r.gwp_ar4 }}</span>
           {%- if save >= 10 %}<span class="ac-save">−{{ save }}% GWP</span>{% endif %}
+          {%- if r.retrofit_note %}<span class="ac-warn">{{ r.retrofit_note }}</span>{% endif %}
           {%- if r.products.length == 1 %}<span class="ac-prod">{{ r.products[0].name }} →</span>
           {%- elif r.products.length > 1 %}<span class="ac-prod">{{ r.products.length }} {{ T.items }} →</span>
           {%- else %}<span class="ac-prod muted">{{ T.requestQuote }} →</span>{% endif %}

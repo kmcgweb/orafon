@@ -10,6 +10,7 @@ th:
   odp: "0"
   boiling_point: "−51.7"
   replaces: [R-410A, R-22]
+  retrofit_note: ติดไฟได้เล็กน้อย เฉพาะระบบที่ออกแบบมาสำหรับ R-32 ห้ามเติมในระบบ R-22 หรือ R-410A เดิม
   color: "#EA580C"
   color2: "#DB2777"
   order: 10
@@ -22,6 +23,7 @@ th:
     - icon: heatpump
       label: ฮีตปั๊ม
 en:
+  retrofit_note: Mildly flammable. Only for systems designed for R-32. Never charge into existing R-22 or R-410A systems.
   summary: A single-component HFC with roughly one-third the GWP of R-410A, widely used in new residential and commercial air conditioners. Classified as mildly flammable (A2L); install according to safety standards.
   applications:
     - icon: home

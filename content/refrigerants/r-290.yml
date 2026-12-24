@@ -12,6 +12,7 @@ th:
   replaces:
     - R-22
     - R-404A
+  retrofit_note: ติดไฟได้สูง เฉพาะระบบที่ออกแบบมาสำหรับ R-290 ห้ามเติมในระบบ R-22 หรือ R-404A เดิม
   color: "#EF4444"
   color2: "#F59E0B"
   order: 92
@@ -24,6 +25,7 @@ th:
     - icon: heatpump
       label: ฮีตปั๊ม
 en:
+  retrofit_note: Highly flammable. Only for systems designed for R-290. Never charge into existing R-22 or R-404A systems.
   summary: "A natural hydrocarbon refrigerant with very low GWP, used in small air conditioners, display cabinets, freezers and heat pumps designed for R-290. Highly flammable (A3): never use as a replacement in systems designed for A1 refrigerants."
   applications:
     - icon: ac

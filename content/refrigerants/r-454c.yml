@@ -11,6 +11,7 @@ th:
   boiling_point: ""
   replaces:
     - R-404A
+  retrofit_note: ติดไฟได้เล็กน้อย เฉพาะระบบที่ออกแบบมาสำหรับ R-454C ห้ามเติมในระบบ R-404A เดิม
   color: "#059669"
   color2: "#4F46E5"
   order: 68
@@ -23,6 +24,7 @@ th:
     - icon: heatpump
       label: ฮีตปั๊ม
 en:
+  retrofit_note: Mildly flammable. Only for systems designed for R-454C. Never charge into existing R-404A systems.
   summary: An HFO/HFC blend with very low GWP (below 150) for new commercial refrigeration and heat pumps designed for A2L refrigerants, replacing R-404A in new installations.
   applications:
     - icon: fridge

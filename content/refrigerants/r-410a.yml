@@ -10,6 +10,7 @@ th:
   odp: "0"
   boiling_point: "−51.6"
   replaces: [R-22]
+  retrofit_note: แรงดันสูงกว่า R-22 มาก เฉพาะระบบที่ออกแบบมาสำหรับ R-410A ห้ามเติมในระบบ R-22 เดิม
   color: "#7C3AED"
   color2: "#DB2777"
   order: 20
@@ -24,6 +25,7 @@ th:
     - icon: heatpump
       label: ฮีตปั๊ม
 en:
+  retrofit_note: Much higher pressure than R-22. Only for systems designed for R-410A. Never charge into existing R-22 systems.
   summary: A near-azeotropic, non-flammable (A1) HFC blend widely used in air conditioners and heat pumps designed for R-410A. Operates at higher pressure than R-22.
   applications:
     - icon: home

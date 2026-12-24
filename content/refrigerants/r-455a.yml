@@ -11,6 +11,7 @@ th:
   boiling_point: ""
   replaces:
     - R-404A
+  retrofit_note: ติดไฟได้เล็กน้อย เฉพาะระบบที่ออกแบบมาสำหรับ R-455A ห้ามเติมในระบบ R-404A เดิม
   color: "#0D9488"
   color2: "#6366F1"
   order: 70
@@ -23,6 +24,7 @@ th:
     - icon: snow
       label: ห้องเย็นขนาดเล็ก
 en:
+  retrofit_note: Mildly flammable. Only for systems designed for R-455A. Never charge into existing R-404A systems.
   summary: An HFO blend containing CO₂ with very low GWP (below 150) for new condensing units and commercial refrigeration designed for A2L refrigerants, replacing R-404A.
   applications:
     - icon: box

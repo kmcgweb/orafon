@@ -12,6 +12,7 @@ th:
   replaces:
     - R-134a
     - R-12
+  retrofit_note: ติดไฟได้สูง เฉพาะระบบที่ออกแบบมาสำหรับ R-600a ห้ามเติมในระบบ R-12 หรือ R-134a เดิม
   color: "#DC2626"
   color2: "#F97316"
   order: 90
@@ -22,6 +23,7 @@ th:
     - icon: snow
       label: ตู้แช่แข็งขนาดเล็ก
 en:
+  retrofit_note: Highly flammable. Only for systems designed for R-600a. Never charge into existing R-12 or R-134a systems.
   summary: "A natural hydrocarbon refrigerant with very low GWP and good efficiency, used in modern domestic refrigerators and small freezers. Highly flammable (A3): use only in equipment designed for it, handled by trained technicians."
   applications:
     - icon: fridge

@@ -10,6 +10,7 @@ th:
   odp: "0"
   boiling_point: "−29.4"
   replaces: [R-134a]
+  retrofit_note: ติดไฟได้เล็กน้อย เฉพาะระบบที่ออกแบบมาสำหรับ R-1234yf ห้ามเติมในระบบ R-134a เดิม
   color: "#0EA5E9"
   color2: "#4F46E5"
   order: 80
@@ -20,6 +21,7 @@ th:
     - icon: fridge
       label: ตู้แช่เชิงพาณิชย์บางประเภท
 en:
+  retrofit_note: Mildly flammable. Only for systems designed for R-1234yf. Never charge into existing R-134a systems.
   summary: A single-component HFO with ultra-low GWP, now the standard refrigerant in new automotive AC in place of R-134a. Classified as mildly flammable (A2L).
   applications:
     - icon: car
