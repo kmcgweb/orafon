@@ -11,12 +11,12 @@ th:
     ## 1. ระบบเดิมที่ยังใช้งานได้ดี: เปลี่ยนสารแบบ Retrofit
     สำหรับเครื่องที่ยังไม่หมดอายุการใช้งาน สามารถเปลี่ยนไปใช้สารที่ออกแบบมาเพื่อแทน R-22 โดยไม่ต้องเปลี่ยนเครื่องทั้งชุด
 
-    - **R-407C** — สาร HFC Blend แบบ Zeotropic คุณสมบัติใกล้เคียง R-22 นิยมใช้ในแอร์และ Chiller ส่วนใหญ่ต้องเปลี่ยนน้ำมันหล่อลื่นเป็น POE และต้องเติมในสถานะของเหลวเพราะมี Temperature glide
-    - **R-417A** — ออกแบบมาสำหรับงาน Retrofit จาก R-22 โดยเฉพาะ ในหลายกรณีใช้กับน้ำมันหล่อลื่นเดิมได้
-    - **R-448A (Solstice® N40) / R-449A / R-407F** — สำหรับงานทำความเย็น เช่น ห้องเย็นและตู้แช่ที่เคยใช้ R-22
+    - **[R-407C](/products/orafon-r407c/)** — สาร HFC Blend แบบ Zeotropic คุณสมบัติใกล้เคียง R-22 นิยมใช้ในแอร์และ Chiller ส่วนใหญ่ต้องเปลี่ยนน้ำมันหล่อลื่นเป็น POE และต้องเติมในสถานะของเหลวเพราะมี Temperature glide
+    - **[R-417A](/products/orafon-r417a/)** — ออกแบบมาสำหรับงาน Retrofit จาก R-22 โดยเฉพาะ ในหลายกรณีใช้กับน้ำมันหล่อลื่นเดิมได้
+    - **[R-448A (Solstice® N40)](/products/solstice-n40/) / [R-449A](/products/solstice-r449a/) / [R-407F](/products/orafon-r407f/)** — สำหรับงานทำความเย็น เช่น ห้องเย็นและตู้แช่ที่เคยใช้ R-22
 
     ## 2. ติดตั้งเครื่องใหม่: เลือกสารที่อุปกรณ์ออกแบบมา
-    เครื่องปรับอากาศรุ่นใหม่ส่วนใหญ่ใช้ **R-32**, **R-410A** หรือ **R-454B** ซึ่งทำงานที่แรงดันสูงกว่า R-22 มาก จึง **ห้ามนำไปเติมในระบบ R-22 เดิม** ต้องใช้กับเครื่องที่ออกแบบมาสำหรับสารนั้นเท่านั้น
+    เครื่องปรับอากาศรุ่นใหม่ส่วนใหญ่ใช้ **[R-32](/products/orafon-r32/)**, **[R-410A](/products/orafon-r410a/)** หรือ **[R-454B](/products/solstice-r454b/)** ซึ่งทำงานที่แรงดันสูงกว่า R-22 มาก จึง **ห้ามนำไปเติมในระบบ R-22 เดิม** ต้องใช้กับเครื่องที่ออกแบบมาสำหรับสารนั้นเท่านั้น
 
     ## ก่อนเปลี่ยนสาร ควรตรวจสอบ
     - คำแนะนำของผู้ผลิตเครื่องและคอมเพรสเซอร์
@@ -34,12 +34,12 @@ en:
     ## 1. Existing systems in good condition: retrofit
     Equipment that still has useful life can be converted to a refrigerant designed to replace R-22 without replacing the whole unit.
 
-    - **R-407C** — a zeotropic HFC blend with properties close to R-22, common in air conditioning and chillers. Usually requires a change to POE oil, and must be charged as liquid because of its temperature glide.
-    - **R-417A** — designed specifically for R-22 retrofits; in many cases it works with the existing oil.
-    - **R-448A (Solstice® N40) / R-449A / R-407F** — for refrigeration such as cold rooms and cabinets that previously used R-22.
+    - **[R-407C](/en/products/orafon-r407c/)** — a zeotropic HFC blend with properties close to R-22, common in air conditioning and chillers. Usually requires a change to POE oil, and must be charged as liquid because of its temperature glide.
+    - **[R-417A](/en/products/orafon-r417a/)** — designed specifically for R-22 retrofits; in many cases it works with the existing oil.
+    - **[R-448A (Solstice® N40)](/en/products/solstice-n40/) / [R-449A](/en/products/solstice-r449a/) / [R-407F](/en/products/orafon-r407f/)** — for refrigeration such as cold rooms and cabinets that previously used R-22.
 
     ## 2. New installations: use the refrigerant the equipment is designed for
-    Most new air conditioners use **R-32**, **R-410A** or **R-454B**. These run at much higher pressure than R-22, so they **must never be charged into an existing R-22 system** — only into equipment designed for them.
+    Most new air conditioners use **[R-32](/en/products/orafon-r32/)**, **[R-410A](/en/products/orafon-r410a/)** or **[R-454B](/en/products/solstice-r454b/)**. These run at much higher pressure than R-22, so they **must never be charged into an existing R-22 system** — only into equipment designed for them.
 
     ## Before converting, check
     - The equipment and compressor manufacturer's guidance

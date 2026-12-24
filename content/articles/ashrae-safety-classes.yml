@@ -21,11 +21,11 @@ th:
     ## ตัวอย่างสารที่พบบ่อย
     | รหัส | ตัวอย่าง |
     |---|---|
-    | A1 | R-22, R-134a, R-410A, R-404A, R-448A |
-    | A2L | R-32, R-454B, R-1234yf |
-    | A2 | R-152a, R-141b |
-    | A3 | R-290 (Propane), R-600a (Isobutane) |
-    | B1 | R-245fa |
+    | A1 | [R-22](/products/orafon-r22/), [R-134a](/products/orafon-r134a/), [R-410A](/products/orafon-r410a/), [R-404A](/products/orafon-r404a/), [R-448A](/products/solstice-n40/) |
+    | A2L | [R-32](/products/orafon-r32/), [R-454B](/products/solstice-r454b/), [R-1234yf](/products/orafon-r1234yf/) |
+    | A2 | [R-152a](/products/orafon-r152a/) |
+    | A3 | [R-290](/products/orafon-r290/) (Propane), [R-600a](/products/orafon-r600a/) (Isobutane) |
+    | B1 | [R-245fa](/products/orafon-r245fa/) |
 
     ## สิ่งที่ช่างควรรู้
     - สารกลุ่ม **A2L และ A3** ต้องใช้กับอุปกรณ์ที่ออกแบบมาสำหรับสารกลุ่มนั้นเท่านั้น **ห้ามเติมแทนในระบบที่ออกแบบสำหรับสาร A1**
@@ -52,11 +52,11 @@ en:
     ## Common examples
     | Class | Examples |
     |---|---|
-    | A1 | R-22, R-134a, R-410A, R-404A, R-448A |
-    | A2L | R-32, R-454B, R-1234yf |
-    | A2 | R-152a, R-141b |
-    | A3 | R-290 (Propane), R-600a (Isobutane) |
-    | B1 | R-245fa |
+    | A1 | [R-22](/en/products/orafon-r22/), [R-134a](/en/products/orafon-r134a/), [R-410A](/en/products/orafon-r410a/), [R-404A](/en/products/orafon-r404a/), [R-448A](/en/products/solstice-n40/) |
+    | A2L | [R-32](/en/products/orafon-r32/), [R-454B](/en/products/solstice-r454b/), [R-1234yf](/en/products/orafon-r1234yf/) |
+    | A2 | [R-152a](/en/products/orafon-r152a/) |
+    | A3 | [R-290](/en/products/orafon-r290/) (Propane), [R-600a](/en/products/orafon-r600a/) (Isobutane) |
+    | B1 | [R-245fa](/en/products/orafon-r245fa/) |
 
     ## What technicians should know
     - **A2L and A3** refrigerants may only be used in equipment designed for them — **never as a replacement in systems designed for A1 refrigerants**.

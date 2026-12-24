@@ -1,0 +1,98 @@
+th:
+  id: r1234yf-vs-r134a
+  date: 2026-12-22
+  cover: ""
+  draft: false
+  title: R-1234yf กับ R-134a ต่างกันอย่างไร ใช้แทนกันได้ไหม
+  excerpt: น้ำยาแอร์รถยนต์สองเบอร์นี้มีจุดเดือดใกล้เคียงกัน แต่ต่างกันที่ค่า GWP การติดไฟ หัวต่อ และน้ำมันคอมเพรสเซอร์ จึงไม่ควรเติมแทนกัน
+  seo_title: R-1234yf กับ R-134a ต่างกันอย่างไร เติมแทนกันได้ไหม
+  seo_description: เทียบน้ำยาแอร์รถยนต์ R-1234yf กับ R-134a ทั้งค่า GWP การติดไฟ หัวต่อ และน้ำมันคอมเพรสเซอร์ พร้อมคำตอบว่าเติมแทนกันได้หรือไม่ มีแหล่งอ้างอิง
+  body: |
+    **คำตอบสั้น ๆ: ไม่ควรเติมแทนกัน** รถที่ออกแบบมาสำหรับ R-134a ให้ใช้ R-134a และรถที่ออกแบบมาสำหรับ R-1234yf ให้ใช้ R-1234yf โดยดูเบอร์สารจากป้ายในห้องเครื่องหรือคู่มือรถ
+
+    ## ตารางเปรียบเทียบ
+    | หัวข้อ | R-134a | R-1234yf |
+    |---|---|---|
+    | ประเภท | HFC | HFO |
+    | ค่า GWP (AR4) | 1,430 | 4 |
+    | ค่า ODP | 0 | 0 |
+    | ระดับความปลอดภัย (ASHRAE 34) | A1 ไม่ลุกลามไฟ | A2L ติดไฟได้เล็กน้อย |
+    | จุดเดือด | ประมาณ −26 °C | ประมาณ −29 °C |
+
+    ค่า GWP ต่างกันได้ตามฉบับรายงานของ IPCC ที่ใช้อ้างอิง อ่านเพิ่มที่ [GWP และ ODP คืออะไร](/articles/gwp-odp-explained/)
+
+    ## ทำไมรถรุ่นใหม่จึงเปลี่ยนมาใช้ R-1234yf
+    เหตุผลหลักคือค่า GWP สหภาพยุโรปห้ามใช้สารที่มีฟลูออรีนและมีค่า GWP เกิน 150 ในระบบแอร์ของรถใหม่ที่วางขายตั้งแต่วันที่ 1 มกราคม 2017 (รถยนต์นั่งและรถเพื่อการพาณิชย์ขนาดเล็ก) R-134a มีค่าเกินเกณฑ์นี้ ส่วนในสหรัฐอเมริกา EPA ระบุว่ารถขนาดเล็ก (light-duty) ส่วนใหญ่ใช้ R-1234yf แล้ว
+
+    ข้อกำหนดของแต่ละประเทศไม่เหมือนกัน และรถที่ใช้ R-134a อยู่ยังต้องซ่อมบำรุงด้วย R-134a ตามที่ระบบออกแบบไว้
+
+    ## ทำไมจึงไม่ควรเติมแทนกัน
+    - **การติดไฟ** — R-1234yf อยู่ในกลุ่ม A2L แม้จุดติดไฟยากและเปลวไฟลามช้า แต่ระบบ R-134a เดิมไม่ได้ออกแบบมาสำหรับสารที่ติดไฟได้
+    - **หัวต่อ** — ข้อกำหนดของ EPA ให้แต่ละสารใช้หัวต่อเฉพาะของตัวเอง เพื่อป้องกันการเติมผิดเบอร์ จึงไม่ควรใช้หัวแปลงเพื่อเติมข้ามเบอร์
+    - **น้ำมันคอมเพรสเซอร์** — น้ำมันของ R-134a อาจใช้กับ R-1234yf ไม่ได้ ตัวอย่างจาก DENSO: ND-oil 12 (PAG 46) ใช้ได้กับทั้งสองสาร แต่ ND-oil 8 (PAG 46) ห้ามใช้กับ R-1234yf แม้เป็นเบอร์ความหนืดเดียวกัน
+
+    ## สิ่งที่ช่างควรตรวจก่อนเติม
+    - เบอร์สารและปริมาณบรรจุจากป้ายในห้องเครื่องหรือคู่มือรถ
+    - ชนิดน้ำมันตามที่ผู้ผลิตรถหรือคอมเพรสเซอร์กำหนด คอมเพรสเซอร์ไฟฟ้าในรถไฮบริดและรถไฟฟ้าหลายรุ่นใช้น้ำมัน POE ห้ามเดาจากเบอร์สารอย่างเดียว
+    - เครื่องมือและเครื่องเติมต้องรองรับ R-1234yf และสารกลุ่ม A2L
+    - กู้คืนสารเดิมด้วยเครื่องที่เหมาะสม ห้ามปล่อยสู่บรรยากาศ
+
+    ## สินค้าที่เกี่ยวข้อง
+    - [ORAFON R-1234yf](/products/orafon-r1234yf/) สำหรับแอร์รถยนต์ที่ออกแบบมาสำหรับ R-1234yf
+    - [ORAFON R-134a](/products/orafon-r134a/) สำหรับระบบที่ออกแบบมาสำหรับ R-134a
+
+    ไม่แน่ใจว่าระบบใช้สารเบอร์ไหน [ติดต่อทีมงาน ORAFON](/contact/) ได้
+
+    ## แหล่งอ้างอิง
+    - [US EPA — Acceptable Refrigerants and their Impacts](https://www.epa.gov/mvac/acceptable-refrigerants-and-their-impacts) (ค่า GWP, การใช้งานในรถใหม่, หัวต่อ)
+    - [US EPA — Final rule on HFO-1234yf, 4 May 2022](https://public-inspection.federalregister.gov/2022-08923.pdf) (การติดไฟ, การใช้เฉพาะระบบที่ออกแบบไว้, การห้ามปล่อยสาร)
+    - [European Commission — Mobile air-conditioning systems](https://single-market-economy.ec.europa.eu/sectors/automotive-industry/environmental-protection/mobile-air-conditioning-systems-macs_en) (เกณฑ์ GWP 150)
+    - [ASHRAE Handbook 2025, Chapter 29: Refrigerants](https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch29/F25_Ch29_si.aspx) (ระดับความปลอดภัย, จุดเดือด)
+    - [DENSO — Compressor oil and refrigerants](https://assets.denso-am.eu/production/attachments/AC-Compressor-oil-and-refrigerants-bulletin-English.pdf) (น้ำมันคอมเพรสเซอร์)
+en:
+  title: "R-1234yf vs R-134a: what is the difference, and are they interchangeable?"
+  excerpt: These two automotive refrigerants boil at similar temperatures but differ in GWP, flammability, service fittings and compressor oil, so one should not be charged in place of the other.
+  seo_title: "R-1234yf vs R-134a: differences and interchangeability"
+  seo_description: Compare R-1234yf and R-134a for car air conditioning by GWP, flammability, fittings and compressor oil, and see why they should not be interchanged.
+  body: |
+    **Short answer: do not charge one in place of the other.** Use R-134a in vehicles designed for R-134a, and R-1234yf in vehicles designed for R-1234yf. The refrigerant is shown on the under-bonnet label or in the vehicle manual.
+
+    ## Comparison
+    | | R-134a | R-1234yf |
+    |---|---|---|
+    | Type | HFC | HFO |
+    | GWP (AR4) | 1,430 | 4 |
+    | ODP | 0 | 0 |
+    | Safety class (ASHRAE 34) | A1, no flame propagation | A2L, mildly flammable |
+    | Boiling point | About −26 °C | About −29 °C |
+
+    GWP figures vary with the IPCC report used. See [What are GWP and ODP?](/en/articles/gwp-odp-explained/)
+
+    ## Why newer cars use R-1234yf
+    The main reason is GWP. Since 1 January 2017 the European Union has banned fluorinated refrigerants with a GWP above 150 in the air conditioning of new vehicles placed on its market (passenger cars and light commercial vehicles). R-134a is above that limit. In the United States, the EPA says most light-duty vehicles now use R-1234yf.
+
+    Rules differ between countries, and vehicles running on R-134a should still be serviced with R-134a, as their systems were designed for it.
+
+    ## Why they should not be interchanged
+    - **Flammability** — R-1234yf is class A2L. It is hard to ignite and burns slowly, but existing R-134a systems were not designed for a flammable refrigerant.
+    - **Fittings** — EPA rules require unique fittings for each refrigerant to prevent mix-ups. Do not use adapters to charge the wrong one.
+    - **Compressor oil** — oil for R-134a may not suit R-1234yf. In DENSO's range, ND-oil 12 (PAG 46) works with both, but ND-oil 8 (also PAG 46) must not be used with R-1234yf.
+
+    ## Check before charging
+    - The refrigerant and charge amount on the under-bonnet label or in the manual
+    - The oil specified by the vehicle or compressor maker. Electric compressors in many hybrid and electric vehicles use POE oil, so never guess from the refrigerant alone
+    - Tools and charging equipment suitable for R-1234yf and A2L refrigerants
+    - Recover the old refrigerant with suitable equipment. Never vent it to atmosphere
+
+    ## Related products
+    - [ORAFON R-1234yf](/en/products/orafon-r1234yf/) for car air conditioning designed for R-1234yf
+    - [ORAFON R-134a](/en/products/orafon-r134a/) for systems designed for R-134a
+
+    Not sure which refrigerant your system uses? [Contact the ORAFON team](/en/contact/).
+
+    ## Sources
+    - [US EPA — Acceptable Refrigerants and their Impacts](https://www.epa.gov/mvac/acceptable-refrigerants-and-their-impacts) (GWP, use in new vehicles, fittings)
+    - [US EPA — Final rule on HFO-1234yf, 4 May 2022](https://public-inspection.federalregister.gov/2022-08923.pdf) (flammability, use only in systems designed for it, venting)
+    - [European Commission — Mobile air-conditioning systems](https://single-market-economy.ec.europa.eu/sectors/automotive-industry/environmental-protection/mobile-air-conditioning-systems-macs_en) (GWP 150 limit)
+    - [ASHRAE Handbook 2025, Chapter 29: Refrigerants](https://handbook.ashrae.org/Handbooks/F25/SI/F25_Ch29/F25_Ch29_si.aspx) (safety class, boiling point)
+    - [DENSO — Compressor oil and refrigerants](https://assets.denso-am.eu/production/attachments/AC-Compressor-oil-and-refrigerants-bulletin-English.pdf) (compressor oil)
